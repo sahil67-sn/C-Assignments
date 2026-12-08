@@ -1,0 +1,9 @@
+Array Elements are--
+
+1 2 3 4 5 6 7 8 9 10
+
+First and Second Max Element are--
+
+First Max--10
+
+Second Max--9

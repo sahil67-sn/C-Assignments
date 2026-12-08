@@ -1,0 +1,53 @@
+Television Price Calculator..
+
+1. Colour Television
+2. Black & White Television
+3. Exit
+
+Colour Television..
+1. 24" Television
+2. 32" Television
+
+24" Television
+
+Enter Television Amount -- 10000
+
+Television Price -- 10000.00
+Television Price Discount -- 1000.00
+Television Net Amount -- 9000.00
+
+-----------------------------------------------
+
+Television Price Calculator..
+
+1. Colour Television
+2. Black & White Television
+3. Exit
+
+Colour Television..
+1. 24" Television
+2. 32" Television
+
+32" Television
+
+Enter Television Amount -- 10000
+
+Television Price -- 10000.00
+Television Price Discount -- 1500.00
+Television Net Amount -- 8500.00
+
+-----------------------------------------------
+
+Television Price Calculator..
+
+1. Colour Television
+2. Black & White Television
+3. Exit
+
+Black & White Television
+
+Enter Television Amount -- 10000
+
+Television Price -- 10000.00
+Television Price Discount -- 1200.00
+Television Net Amount -- 8800.00

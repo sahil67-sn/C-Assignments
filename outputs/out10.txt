@@ -1,0 +1,28 @@
+Searching Module ...
+
+1. Linear Search
+2. Binary Search
+3. Exit
+
+Linear Search Module...
+
+Array Elements are --
+
+44 55 33 22 45 8 2 23 1 4
+
+Enter Data to find in Array-- 23
+Data Found .... 23
+
+---------------------------------------------
+
+Binary Search Module...
+
+Array Elements are --
+
+44 55 33 22 45 8 2 23 1 4
+
+Enter Data to find in Array-- 4
+Data Found .... 4
+
+---------------------------------------------
+

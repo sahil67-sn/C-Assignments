@@ -1,0 +1,11 @@
+Palindrome Number Checker --
+
+Enter a Number --6776
+Number 6776 is a Palindrome Number
+
+----------------------------------------
+
+Palindrome Number Checker --
+
+Enter a Number --5696
+Number 5696 is Not a Palindrome Number.

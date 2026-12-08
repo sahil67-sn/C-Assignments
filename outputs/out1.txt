@@ -1,0 +1,15 @@
+Enter Student Details --
+Enter Student Name--Sahil Mohammad
+Enter Student Marks --
+C Programming (0-100) -- 67
+Computer Fundamentals (0-100) -- 67
+Operating System (0-100) -- 67
+
+Student Details Are--
+Student Name--Sahil Mohammad
+C Programming--67.00
+Computer Fundamentals--67.00
+Operating System--67.00
+Total Marks--201/300
+Percentage-- 67.00 %
+Division-- First Division

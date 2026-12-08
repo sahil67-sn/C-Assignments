@@ -1,0 +1,5 @@
+Enter a Number For Find Binary-- n64
+
+Value of N is -- 64
+
+Binary of 64 is --1000000

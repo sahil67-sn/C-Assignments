@@ -1,0 +1,8 @@
+Enter a Number -- 9
+Number 9 is One Digit Number
+
+Enter a Number -- 99
+Number 99 is Two Digit Number
+
+Enter a Number -- 999
+Number 999 is Three Digit Number

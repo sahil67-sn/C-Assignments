@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Mohammad</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>C Programming Assignment</h1>
+            <p>By - Sahil Mohammad - <span>BCA 1 Semester - Dezyne &Eacute;cole College</span></p>
+        </div>
+        <div class="main">
+            <div class="left-panel">
+                <h2>Program List</h2>
+                <ul>
+                    <li><a href="#" onclick="loadFile('programs/program1.c', 1)">Program 1</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program2.c', 2)">Program 2</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program3.c', 3)">Program 3</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program4.c', 4)">Program 4</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program5.c', 5)">Program 5</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program6.c', 6)">Program 6</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program7.c', 7)">Program 7</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program8.c', 8)">Program 8</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program9.c', 9)">Program 9</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program10.c', 10)">Program 10</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program11.c', 11)">Program 11</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program12.c', 12)">Program 12</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program13.c', 13)">Program 13</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program14.c', 14)">Program 14</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program15.c', 15)">Program 15</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program16.c', 16)">Program 16</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program17.c', 17)">Program 17</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program18.c', 18)">Program 18</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program19.c', 19)">Program 19</a></li>
+                    <li><a href="#" onclick="loadFile('programs/program20.c', 20)">Program 20</a></li>
+                </ul>
+            </div>
+            <div class="right-panel">
+                <h2 id="filename">Select a program</h2>
+                <h3>Code</h3>
+                <pre id="code">// Choose Program From left-panel</pre>
+                <h3>Output</h3>
+                <pre id="output">Output...</pre>
+            </div>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 Sahil Mohammad. All rights reserved.</p>
+        </div>
+    </div>
+
+<script>
+var arr = [
+    "Q.1 WAP to input student name and three subject marks from user and print its name, total of marks, percentage and division using else if ladder.",
+    "Q.2 WAP to input a number from user and check number is one, two or three digit using else if ladder.",
+    "Q.3 WAP to input television price from user and calculate net television amount: If television is Colored & 24” discount = 10% or 32” discount = 15%. If television is B & W & 21” discount = 12%",
+    "Q.4 WAP to input a number from user and print number is palindrome or not using while loop.",
+    "Q.5 WAP to input a number from user and check number is prime of not using while loop.",
+    "Q.6 WAP to input a limit from user and print all Armstrong numbers between limit.",
+    "Q.7 WAP to Print a Diamond Pattern or input a limit from user To Print a Diamond Pattern",
+    "Q.8 WAP to input a number from user and print its binary number",
+    "Q.9 WAP to input 10 array elements from user and find first and second maximum numbers",
+    "Q.10 WAP to input 10 elements from user and search an element that is given by user and print it",
+    "Q.11 WAP to input 10 elements from user and insert new element at a given position by user.",
+    "Q.12 WAP to input 10 unique elements from user and print all prime elements available in array. Validate, if any repeated element from user it’s not accepted by array.",
+    "Q.13 WAP to input a number from user and print it into the following series. (Input – 124, Output: 1, 12, 124, 2, 24, 4)",
+    "Q.14 WAP to declare two 3X3 matrix and input dimensions by user and then check it, if dimensions are correct then multiply it else print error message.",
+    "Q.15 WAP to input 10 elements from user and sort it in ascending order and print it using Selection Sort & bubble sort. (Choose sorting option from user)",
+    "Q.16 WAP to input 3X3 matrix from user and print sum of all rows elements. ",
+    "Q.17 WAP to input 3X3 matrix from user and print sum of all column element",
+    "Q.18 WAP to input a String from user and print it in the following pattern. (Example: Input Data – DOG, Output – D, DO, DOG, O, OG, G).",
+    "Q.19 WAP to input a limit from user and print the following series. ( 1, 8 , 72, 46, 521… n).",
+    "Q.20 WAP to input a limit from user and print Fibonacci Series. ",
+];
+function loadFile(filename, index) {
+
+    fetch(filename)
+    .then(response => {
+        if (!response.ok)
+            throw new Error("Cannot load file");
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById("filename").textContent =
+            arr[index - 1];
+
+        document.getElementById("code").textContent =
+            data;
+    })
+    .catch(error => {
+        document.getElementById("code").textContent =
+            error.message;
+    });
+    
+    fetch("outputs/out" + index + ".txt")
+    .then(response => {
+        if (!response.ok)
+            throw new Error("File Not Found");
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById("output").textContent =
+            data;
+    })
+    .catch(error => {
+        document.getElementById("output").textContent =
+            error.message;
+    });
+
+}
+</script>
+</body>
+</html>

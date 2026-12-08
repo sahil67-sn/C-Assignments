@@ -1,0 +1,7 @@
+Enter a Number - 5
+Number 5 is Prime Number.
+
+---------------------------
+
+Enter a Number - 20
+Number 20 is Not Prime Number.

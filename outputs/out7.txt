@@ -1,0 +1,13 @@
+ Enter a Limit --5
+
+ Diamond Pattern --
+
+     X
+    X X
+   X X X
+  X X X X
+ X X X X X
+  X X X X
+   X X X
+    X X
+     X
