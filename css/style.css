@@ -1,5 +1,5 @@
-* { box-sizing: border-box; margin:0px; padding:0px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-
+* { box-sizing: border-box; margin:0px; padding:0px;  }
+*{font-family: initial; font-style: italic;}
 :root {
     --primary: #38BDF8;
     --primary-dark: #0284C7;
@@ -32,6 +32,8 @@
 scrollbar-width:none; scrollbar-color: var(--primary) var(--bg-secondary); }
 
 .main .left-panel ul { list-style:none; padding-top :10px }
+
+.sub{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
 
 .main .left-panel ul li { margin-bottom:5px; 
     padding:10px; border-radius:var(--radius); cursor:pointer;

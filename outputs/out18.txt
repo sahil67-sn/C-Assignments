@@ -1,0 +1,6 @@
+Enter a String --Sahil
+
+
+Series of String is --
+
+S Sa Sah Sahi Sahil a ah ahi ahil h hi hil i il l

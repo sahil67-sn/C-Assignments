@@ -1,5 +1,7 @@
 #include<stdio.h>
 #include<conio.h>
+#include<stdlib.h>
+#include<string.h>
 void selectionsorting();
 void bubblesorting();
 void insertionsorting();
@@ -22,11 +24,11 @@ void main()
  insertionsorting();
  }
  printf("\n\nDo you want to continue. Press 1 else any key..\n");
- c = getch()
+ c = getch();
  if( c == '1')
  main();
 }
-selectionsorting()
+void selectionsorting()
 {
  system("cls");
  int arr[10];
@@ -50,11 +52,11 @@ selectionsorting()
  }
  }
  printf("\n\nAfter Selection Sorting Array Elements Are-- \n");
- for ( i = 0 ; i<10 ; i++
+ for ( i = 0 ; i<10 ; i++){
  printf("%d ",arr[i]);
  }
 }
-bubblesorting()
+void bubblesorting()
 {
  system("cls");
  int arr[10];
@@ -82,7 +84,7 @@ bubblesorting()
         printf("%d ",arr[i]);
  }
 }
-insertionsorting()
+void insertionsorting()
 {
  system("cls");
  int arr[10];

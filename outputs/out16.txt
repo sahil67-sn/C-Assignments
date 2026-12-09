@@ -1,0 +1,16 @@
+Enter Matrix Elements --
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Matrix with Sum of Row Elements
+
+1 2 3 = 6
+4 5 6 = 15
+7 8 9 = 24

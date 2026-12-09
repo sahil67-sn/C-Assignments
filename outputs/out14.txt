@@ -1,0 +1,30 @@
+Matrix Multiplication Module --
+Size of first Matix (2-5)--
+Row... 2
+Colum...2
+Size of second Matix (2-5)--
+Row...2
+Colum...2
+Enter Element of first Matrix--
+1
+2
+3
+4
+Enter Element of second Matrix--
+
+1
+2
+3
+4
+first matrix elements --
+
+1 2
+3 4
+second matrix elements --
+
+1 2
+3 4
+After Multiplication Matrix Elements are--
+
+7 10
+15 22

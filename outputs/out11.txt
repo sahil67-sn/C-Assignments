@@ -1,0 +1,10 @@
+Array Elements are --
+
+1 2 3 4 5 6 7 8 9 10
+
+Enter New Element Data -- 67
+Enter Position for Insert New Element -- 5
+
+After Insert New Element, Array Elements --
+
+1 2 3 4 5 67 6 7 8 9 10
